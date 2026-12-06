@@ -1,0 +1,21 @@
+.react-image-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:16px;margin-top:16px}.react-image-grid figure{margin:0;padding:12px;border:1px solid #e5e7eb;border-radius:12px;text-align:center}.react-image-grid img{width:100%;height:58px;object-fit:contain}.react-image-grid figcaption{font-size:13px;margin-top:8px}.react-concepts button{border:0;border-radius:8px;padding:10px 14px;background:#4f46e5;color:white;font-weight:600}.react-concepts input{padding:10px;border:1px solid #cbd5e1;border-radius:8px;min-width:180px}
+
+
+/* React concepts teaching section */
+.react-concepts{padding:80px 7%;background:var(--section-bg,#f8fafc);color:var(--text-color,#1f2937)}
+.react-concepts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1180px;margin:34px auto 0}
+.react-concept-card{position:relative;background:var(--card-bg,#fff);border:1px solid var(--border-color,#e5e7eb);border-radius:16px;padding:26px;box-shadow:0 8px 24px rgba(15,23,42,.06);min-width:0}
+.react-concept-card h3{margin:8px 0 10px;font-size:1.35rem}
+.react-concept-card>p{line-height:1.65;min-height:52px}
+.react-concept-number{font-size:12px;font-weight:800;letter-spacing:1px;color:#6366f1}
+.react-concept-wide{grid-column:1/-1}
+.concept-demo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px;margin:16px 0;background:rgba(99,102,241,.06);border-radius:12px}
+.concept-demo input{max-width:100%;box-sizing:border-box}
+.concept-demo button:disabled{opacity:.65;cursor:wait}
+.concept-counter{font-size:30px;min-width:42px;text-align:center}
+.concept-actions{display:flex;gap:8px;flex-wrap:wrap}
+.concept-result{margin:0;line-height:1.6;overflow-wrap:anywhere}
+.react-concept-card>code{display:block;white-space:normal;overflow-wrap:anywhere;background:#111827;color:#e5e7eb;padding:12px;border-radius:8px;font-size:12px}
+.react-image-grid{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+.react-image-grid figure{background:var(--card-bg,#fff)}
+@media(max-width:700px){.react-concepts{padding:56px 5%}.react-concepts-grid{grid-template-columns:1fr}.react-concept-wide{grid-column:auto}.react-concept-card{padding:20px}}
